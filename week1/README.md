@@ -1,14 +1,23 @@
-# Week 1: Build the Page Structure (HTML)
+# Web Development Portfolio — Week 1 (HTML Page Structure)
+
+**Developer:** Sivaprasath K (`skathiresan345@gmail.com`)  
+**Internship:** YuvaIntern — Web Development Winter Internship (Week 1)
 
 ## Overview
-Created a semantic HTML portfolio page (`index.html`) for the YuvaIntern Web Development Winter Internship featuring a `<header>`, `<nav>`, About `<section>`, Skills list (`<ul>`), a Projects section with 3 cards, a Contact `<form>` (name, email, message), and a `<footer>` with non-empty `alt` text on every `<img>`.
+A multi-section personal portfolio built with pure **semantic HTML5** (`index.html`), ready for CSS styling in Week 2 (`style.css`) and JavaScript interactivity in Week 3.
 
-## Reference
-- MDN Web Docs: HTML basics (https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Your_first_website/Creating_the_content)
+## Included Sections & Required Tags
+- **Header & Navigation** (`<header>`, `<nav>`, `<ul>`, `<li>`, `<a>`, `<img>` with `alt` text)
+- **About Me** (`<section id="about">`, `<h2>`, `<p>`, `<strong>`)
+- **Technical Skills** (`<section id="skills">`, `<ul>`, `<li>`)
+- **Featured Projects** (`<section id="projects">`, 3 `<article class="project-card">` cards inside `.projects-grid`)
+- **Contact Form** (`<section id="contact">`, `<form>`, `<label>`, `<input>`, `<textarea>`, `<button>`)
+- **Footer** (`<footer>`, copyright, email & GitHub links)
 
-## HTML Tags, Attributes, and Semantic Elements
-HTML tags wrap content to define document structure (for example, `<h1>`, `<p>`, `<ul>`, and `<form>`). Attributes sit inside opening tags as name-value pairs to supply metadata or behavior, such as `href` on links, `type` on inputs, and `alt` text on images for accessibility. Semantic elements—including `<header>`, `<nav>`, `<section>`, and `<footer>`—communicate meaning directly to browsers, search engines, and assistive technologies instead of relying solely on generic containers.
+## Learning Reference
+- MDN Guide: [HTML: Creating the content](https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Your_first_website/Creating_the_content)
 
-## Deliverables
-- `index.html` (multi-section portfolio markup)
-- Report: `WebDev_Week1_HTML_Portfolio_Report_Final.docx` (submitted on YuvaIntern)
+## How to Run Locally
+1. Download or clone this repository.
+2. Keep `index.html` and the `images/` folder in the same directory.
+3. Open `index.html` in Google Chrome (or use VS Code Live Server).
